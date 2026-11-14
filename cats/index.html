@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accuil des Chats</title>
+    <link rel="stylesheet" href="../src/css/styles.css">
+</head>
+<body>
+    <header class="header">
+    <button class="burger" type="button" popovertarget="menu" aria-label="Menu">
+      🍔
+    </button>
+
+    <nav class="menu" id="menu" popover aria-label="Main menu">
+      <button class="menu__close burger burger--close" type="button"
+        popovertarget="menu"
+        popovertargetaction="hide"
+        aria-label="Close the menu"
+        autofocus>
+        🍔
+      </button>
+      <ul class="menu__list">
+        <li class="menu__item"><a class="menu__link" href="../index.html">Accueil</a></li>
+        <li class="menu__item"><a class="menu__link" href="index.html">Les chats</a>
+          <ul>
+            <li><a href="chat-1.html">chat 1</a></li>
+            <li><a href="chat-2.html">chat 2</a></li>
+          </ul>
+        </li>
+        <li class="menu__item"><a class="menu__link" href="../dogs/index.html">Les chiens</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Les chats</h1>
+    <img class="media media--fullwidth" src="../public/img/cats/Cat_November_2010-1a.jpg" alt="Un chat tigré assis">
+  </main>
+
+</body>
+</html>
